@@ -85,7 +85,3 @@ Get-FileHash .\STOSM-v1.0.0-Portable-x64.zip -Algorithm SHA256
 ## Phản hồi & Báo lỗi
 
 Nếu gặp lỗi hoặc muốn góp ý tính năng, vui lòng mở mục **[Issues](https://github.com/STNorah09/stosm-releases/issues)** kèm phiên bản Windows (Win 10/11) và phiên bản STOSM đang dùng.
-
-## Giấy phép
-
-MIT License.
