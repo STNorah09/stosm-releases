@@ -6,7 +6,7 @@
 
 ## Tải xuống (Bản Portable x64)
 
-👉 **[Tải phiên bản mới nhất tại trang Releases](https://github.com/STNorah09/<ten-repo-public>/releases/latest)**
+👉 **[Tải phiên bản mới nhất tại trang Releases](https://github.com/STNorah09/stosm-releases/releases/latest)**
 
 - **Hệ điều hành hỗ trợ:** Windows 10 (22H2 / Build 19041+) & Windows 11 (64-bit).
 - **Gói tải về gồm:** `STOSM-v<Phiên bản>-Portable-x64.zip` và file kiểm tra toàn vẹn `SHA256SUMS.txt`.
@@ -84,7 +84,7 @@ Get-FileHash .\STOSM-v1.0.0-Portable-x64.zip -Algorithm SHA256
 
 ## Phản hồi & Báo lỗi
 
-Nếu gặp lỗi hoặc muốn góp ý tính năng, vui lòng mở mục **[Issues](https://github.com/STNorah09/<ten-repo-public>/issues)** kèm phiên bản Windows (Win 10/11) và phiên bản STOSM đang dùng.
+Nếu gặp lỗi hoặc muốn góp ý tính năng, vui lòng mở mục **[Issues](https://github.com/STNorah09/stosm-releases/issues)** kèm phiên bản Windows (Win 10/11) và phiên bản STOSM đang dùng.
 
 ## Giấy phép
 
